@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>College Event Portal</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+  font-family:Arial,sans-serif;
+  background:#FFF8F0;
+  margin:0;
+}
+
+header,footer{
+  background:#1B263B;
+  color:white;
+  text-align:center;
+  padding:15px;
+}
+
+nav{
+  background:#415A77;
+  text-align:center;
+  padding:10px;
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+  margin:10px;
+}
+
+.container{
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  flex-wrap:wrap;
+  padding:20px;
+}
+
+.card{
+  width:300px;
+  background:white;
+  border-radius:10px;
+  overflow:hidden;
+  box-shadow:0 3px 8px gray;
+}
+
+.card img{
+  width:100%;
+  height:180px;
+}
+
+.card-content{
+  padding:10px;
+}
+
+.card h3{
+  color:#FF7F50;
+}
+
+video{
+  width:80%;
+  display:block;
+  margin:20px auto;
+}
+
+.report{
+  width:80%;
+  margin:auto;
+  background:white;
+  padding:15px;
+  border-radius:10px;
+}
+
+@media(max-width:768px){
+  .card,.report{width:90%;}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>CHITKARA UNIVERSITY</h1>
+  <p>Annual Cultural & Technical Fest 2026</p>
+</header>
+
+<nav>
+  <a href="#">Home</a>
+  <a href="#">Events</a>
+  <a href="#">Gallery</a>
+  <a href="#">Contact</a>
+</nav>
+
+<div class="container">
+
+<div class="card">
+  <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f" alt="Cultural Event">
+  <div class="card-content">
+    <h3>Cultural Night</h3>
+    <p>Dance, music and cultural performances by students.</p>
+  </div>
+</div>
+
+<div class="card">
+  <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4" alt="Hackathon">
+  <div class="card-content">
+    <h3>Hackathon</h3>
+    <p>Coding competitions and innovation challenges.</p>
+  </div>
+</div>
+
+</div>
+
+<video controls>
+  <source src="college-event.mp4" type="video/mp4">
+</video>
+
+<div class="report">
+  <h2>Testing Report</h2>
+  <ul>
+    <li>Tested on Chrome, Firefox and Edge.</li>
+    <li>Responsive on desktop and mobile.</li>
+    <li>Images and video optimized.</li>
+    <li>Flexbox used for compatibility.</li>
+  </ul>
+</div>
+
+<footer>
+  © 2026 Chitkara University Event Portal
+</footer>
+
+</body>
+</html>
