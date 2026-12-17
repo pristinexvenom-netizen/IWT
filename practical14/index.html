@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Food Menu</title>
+
+<style>
+body{
+  background:#4A0000;
+  color:white;
+  font-family:Arial;
+  margin:20px;
+}
+
+h1{
+  text-align:center;
+  font-size:50px;
+}
+
+.menu{
+  display:flex;
+  justify-content:space-between;
+  flex-wrap:wrap;
+}
+
+.left,.right{
+   width:45%;
+}
+
+h2{
+  text-align:center;
+  border-bottom:2px solid white;
+}
+
+.item{
+   display:flex;
+   justify-content:space-between;
+   margin:10px 0;
+}
+
+.price{
+    color:gold;
+}
+
+img{
+  display:block;
+  margin:auto;
+  border-radius:10px;
+}
+</style>
+</head>
+
+<body>
+
+<h1>FOOD MENU</h1>
+
+<div class="menu">
+
+<div class="left">
+
+    <h2>STARTERS</h2>
+
+    <div class="item"><span>French Fries</span><span class="price">₹160</span></div>
+    <div class="item"><span>Potato Wedges</span><span class="price">₹180</span></div>
+    <div class="item"><span>Cheese Chips</span><span class="price">₹220</span></div>
+
+    <br>
+
+  <img
+src="https://th.bing.com/th/id/OIP.8UeIFPMYwIErE1ShRYB9QAHaEo?w=353&h=182&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" width="180" alt="Pizza">
+
+    <h2>PIZZA</h2>
+
+  <div class="item"><span>Margherita Pizza</span><span class="price">₹420</span></div>
+  <div class="item"><span>Cheese Burst Pizza</span><span
+class="price">₹520</span></div>
+  <div class="item"><span>Farmhouse Pizza</span><span class="price">₹480</span></div>
+
+</div>
+
+<div class="right">
+
+  <img src="https://i0.wp.com/thenutritionadventure.com/wp-content/uploads/2017/07/PourHouseAmericanBurger.jpg?resize=5236%2C3490" width="180"
+alt="Burger">
+
+ <h2>BURGERS</h2>
+
+  <div class="item"><span>Veg Burger</span><span class="price">₹279</span></div>
+  <div class="item"><span>Chicken Burger</span><span class="price">₹329</span></div>
+  <div class="item"><span>Double Cheese Burger</span><span
+class="price">₹399</span></div>
+
+ <br>
+
+ <h2>DRINKS</h2>
+
+ <div class="item"><span>Cold Coffee</span><span class="price">₹149</span></div>
+ <div class="item"><span>Chocolate Shake</span><span class="price">₹169</span></div>
+ <div class="item"><span>Orange Juice</span><span class="price">₹129</span></div>
+
+</div>
+
+</div>
+
+</body>
+</html>
