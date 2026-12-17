@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Travel Destination Showcase</title>
+
+<style>
+body{
+  font-family:Arial,sans-serif;
+  text-align:center;
+  background:#DDF6FF;
+}
+
+h1{
+  color:#0077B6;
+  animation:slide 1.5s;
+}
+
+.container{
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  flex-wrap:wrap;
+}
+
+.card{
+  width:250px;
+  background:white;
+  padding:15px;
+  border-radius:15px;
+  box-shadow:0 4px 10px gray;
+  transition:0.5s;
+}
+
+.card:hover{
+  transform:scale(1.05);
+}
+
+img{
+  width:100%;
+  border-radius:10px;
+}
+
+.offer{
+  color:red;
+  font-weight:bold;
+  animation:blink 1s infinite;
+}
+
+button{
+  background:#FF9F1C;
+  color:white;
+  border:none;
+  padding:10px 15px;
+  border-radius:8px;
+}
+
+@keyframes slide{
+  from{opacity:0;}
+  to{opacity:1;}
+}
+
+@keyframes blink{
+  50%{opacity:0.4;}
+}
+</style>
+</head>
+
+<body>
+
+<h1>     Explore Dream Destinations   </h1>
+
+<div class="container">
+
+<div class="card">
+  <img src="https://th.bing.com/th/id/OIP.JYFl9hmvmuGx-DYhGgMqlAHaE8?w=272&h=182&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="Goa">
+  <h2>Goa</h2>
+  <p>Beautiful beaches and exciting nightlife.</p>
+  <p class="offer">25% OFF</p>
+  <button>Book Now</button>
+</div>
+
+<div class="card">
+  <img src="https://th.bing.com/th/id/OIP.FTKPk-mScIpZXyzdLJj58wHaGp?w=209&h=150&c=6&r=0&o=7&dpr=1.3&pid=1.7&rm=3"
+alt="Manali">
+  <h2>Manali</h2>
+  <p>Snowy mountains and adventure activities.</p>
+  <p class="offer">Limited Offer</p>
+  <button>Book Now</button>
+</div>
+
+<div class="card">
+  <img
+src="https://th.bing.com/th/id/OIP.ciw84Yf57skGAK8ED9yAAQHaEK?w=317&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="Jaipur">
+  <h2>Jaipur</h2>
+  <p>Royal palaces and rich heritage culture.</p>
+  <p class="offer">30% OFF</p>
+  <button>Book Now</button>
+</div>
+
+</div>
+
+</body>
+</html>
